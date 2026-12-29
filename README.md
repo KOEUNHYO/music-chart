@@ -1,6 +1,6 @@
 # 🎵 실시간 인기 음악 차트 (Last.fm)
 
-⏰ Updated at: 2026-12-28 00:29:20
+⏰ Updated at: 2026-12-29 03:24:46
 
 ## 📈 Top Tracks
 
